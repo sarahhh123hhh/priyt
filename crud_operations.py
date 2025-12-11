@@ -1,7 +1,7 @@
 # models/crud_operations.py
 import sqlite3
-from models.database import Database
-from models import Animal, AdoptionRequest
+from database import Database  # Прямой импорт
+from models import Animal, AdoptionRequest  # Прямой импорт
 from typing import List, Tuple, Optional, Dict
 
 
